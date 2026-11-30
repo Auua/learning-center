@@ -1,7 +1,5 @@
-# Copyrighted textbook sources and their PDF-extraction intermediates (runbook step 5)
-/Japanese/60 Lahteet/PDF/
-/Japanese/60 Lahteet/.mnn-rebuild/
-/Japanese/60 Lahteet/.kic-rebuild/
+# Source material (textbooks, PDFs, extraction intermediates) — local only, not in git
+/Japanese/60 Lahteet/
 
 # Editor / OS state
 .DS_Store
