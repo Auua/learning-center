@@ -23,9 +23,9 @@ compare:
   - "[[～なくちゃ・～なきゃ (puhekielinen pakko)]]"
 sources:
   - "[[Minna no Nihongo Chuukyuu I#Luku 7]]"
-status: new
-confidence: 1
-reviewed:
+status: learning
+confidence: 2
+reviewed: 2026-12-01
 created: 2026-09-05
 tags:
   - grammar/perusrakenne
